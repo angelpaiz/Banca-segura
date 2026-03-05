@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Registro de cliente</h2>
+
+<form method="POST" action="guardar.php">
+    <label>Nombre:</label><br>
+    <input type="text" name="nombre" required><br><br>
+
+    <label>fecha:</label><br>
+    <input type="date" name="fecha" required><br><br>
+    
+    <label for="opciones">Tipo de servicio: </label><br></br>
+<select id="opciones" name="opciones">
+
+  <option value="opcion1">Credito.</option>
+  <option value="opcion2">Tarjeta.</option>
+  <option value="opcion3">Cuenta nueva.</option>
+  <option value="opcion4">Otro.</option>
+
+</select>
+    
+
+    <h2>Agregar comentario</h2>
+
+<form method="POST" action="guardar.php">
+    <textarea name="mensaje"></textarea><br><br>
+    <button type="submit">Guardar</button>
+</body>
+</html>
